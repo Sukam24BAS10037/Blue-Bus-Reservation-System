@@ -1,5 +1,5 @@
 from src.bus import Bus
-from booking import Booking
+from src.booking import Booking
 from src.passenger import Passenger
 from src.data_manager import DataManager
 
